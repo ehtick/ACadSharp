@@ -1525,6 +1525,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Entities.LoftPlaneNormalType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Entities.LoftPlaneNormalType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Entities.LoftPlaneNormalType",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Entities.LoftedSurface.Profile.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Entities.LoftedSurface.Profile.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Entities.LoftedSurface.Profile",
+      "Summary": "<p sourcefile=\"api/ACadSharp.Entities.LoftedSurface.Profile.yml\" sourcestartlinenumber=\"1\">Entity data used as a cross section, guide or path of the loft.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/ACadSharp.Entities.LoftedSurface.yml",
       "output": {
         ".html": {
@@ -1661,7 +1689,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "ACadSharp.Entities.MText.TextColumnData",
-      "Summary": null
+      "Summary": "<p sourcefile=\"api/ACadSharp.Entities.MText.TextColumnData.yml\" sourcestartlinenumber=\"1\">Represents column layout data for multiline text.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -2911,6 +2939,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Entities.SweepAlignment.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Entities.SweepAlignment.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Entities.SweepAlignment",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/ACadSharp.Entities.SweptSurface.yml",
       "output": {
         ".html": {
@@ -3779,6 +3821,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Header.PlotStyleMode.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Header.PlotStyleMode.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Header.PlotStyleMode",
+      "Summary": "<p sourcefile=\"api/ACadSharp.Header.PlotStyleMode.yml\" sourcestartlinenumber=\"1\">Specifies how plot styles are assigned.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/ACadSharp.Header.ShadeEdgeType.yml",
       "output": {
         ".html": {
@@ -3902,6 +3958,20 @@
       "IsMRef": true,
       "Title": "ACadSharp.INamedCadObject",
       "Summary": "<p sourcefile=\"api/ACadSharp.INamedCadObject.yml\" sourcestartlinenumber=\"1\">Defines a CadObject with a unique name.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.IO.AcisEncryption.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.IO.AcisEncryption.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.IO.AcisEncryption",
+      "Summary": "<p sourcefile=\"api/ACadSharp.IO.AcisEncryption.yml\" sourcestartlinenumber=\"1\">Provides encoding, decoding, and binary data utilities for ACIS data.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -6649,6 +6719,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Objects.TableStyle.CellOverrideFlags.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Objects.TableStyle.CellOverrideFlags.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Objects.TableStyle.CellOverrideFlags",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/ACadSharp.Objects.TableStyle.CellStyle.yml",
       "output": {
         ".html": {
@@ -6789,6 +6873,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Objects.VisualStyle.LineType.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Objects.VisualStyle.LineType.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Objects.VisualStyle.LineType",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/ACadSharp.Objects.VisualStyle.yml",
       "output": {
         ".html": {
@@ -6799,7 +6897,21 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "ACadSharp.Objects.VisualStyle",
-      "Summary": "<p sourcefile=\"api/ACadSharp.Objects.VisualStyle.yml\" sourcestartlinenumber=\"1\">Represents a <xref href=\"ACadSharp.Objects.VisualStyle\" data-throw-if-not-resolved=\"false\"></xref> object</p>\n"
+      "Summary": "<p sourcefile=\"api/ACadSharp.Objects.VisualStyle.yml\" sourcestartlinenumber=\"1\">Represents a <xref href=\"ACadSharp.Objects.VisualStyle\" data-throw-if-not-resolved=\"false\"></xref> object.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/ACadSharp.Objects.WiggleAmount.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/ACadSharp.Objects.WiggleAmount.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "ACadSharp.Objects.WiggleAmount",
+      "Summary": null
     },
     {
       "type": "ManagedReference",
@@ -6898,426 +7010,6 @@
       "IsMRef": true,
       "Title": "ACadSharp.OrthographicType",
       "Summary": "<p sourcefile=\"api/ACadSharp.OrthographicType.yml\" sourcestartlinenumber=\"1\">Orthographic type</p>\n"
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataBlobReference.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataBlobReference.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataBlobReference",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataEntry.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataEntry.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataEntry",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataHeader.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataHeader.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataHeader",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataIndex.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataIndex.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataIndex",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataIndexEntry.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataIndexEntry.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataIndexEntry",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataIndexEntryPointer.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataIndexEntryPointer.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataIndexEntryPointer",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataStorage.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataStorage.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataStorage",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataStoragePointers.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataStoragePointers.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataStoragePointers",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.DataValue.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.DataValue.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.DataValue",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.FileHeader.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.FileHeader.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.FileHeader",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.FreeSpaceArea.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.FreeSpaceArea.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.FreeSpaceArea",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.PreviousSave.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.PreviousSave.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.PreviousSave",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Schema.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Schema.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Schema",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaIndex.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaIndex.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaIndex",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaProperty.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaProperty.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaProperty",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaPropertyPointer.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaPropertyPointer.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaPropertyPointer",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaSearch.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaSearch.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaSearch",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaSearchEntry.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaSearchEntry.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaSearchEntry",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SchemaUnknownProperty.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SchemaUnknownProperty.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SchemaUnknownProperty",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SearchEntryObject.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SearchEntryObject.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SearchEntryObject",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SegmentHeader.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SegmentHeader.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SegmentHeader",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.SegmentIndexEntry.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.SegmentIndexEntry.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.SegmentIndexEntry",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.Blob01.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.Blob01.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.Blob01",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.DataField.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.DataField.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.DataField",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.FreeSpace.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.FreeSpace.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.FreeSpace",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.IPrototype1bSegment.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.IPrototype1bSegment.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.IPrototype1bSegment",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.SchemaData.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.SchemaData.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.SchemaData",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.SegmentIndex.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.SegmentIndex.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments.SegmentIndex",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.Segments.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.Segments.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b.Segments",
-      "Summary": null
-    },
-    {
-      "type": "ManagedReference",
-      "source_relative_path": "api/ACadSharp.Prototype1b.yml",
-      "output": {
-        ".html": {
-          "relative_path": "api/ACadSharp.Prototype1b.html"
-        }
-      },
-      "version": "",
-      "Uid": null,
-      "IsMRef": true,
-      "Title": "ACadSharp.Prototype1b",
-      "Summary": null
     },
     {
       "type": "ManagedReference",

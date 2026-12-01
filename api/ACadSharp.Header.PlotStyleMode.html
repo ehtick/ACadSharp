@@ -2,11 +2,11 @@
 <html>
   <head>
     <meta charset="utf-8">
-      <title>Interface IPrototype1bSegment | ACadSharp </title>
+      <title>Enum PlotStyleMode | ACadSharp </title>
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="title" content="Interface IPrototype1bSegment | ACadSharp ">
+      <meta name="title" content="Enum PlotStyleMode | ACadSharp ">
       
-      
+      <meta name="description" content="Specifies how plot styles are assigned.">
       <link rel="icon" href="../favicon.ico">
       <link rel="stylesheet" href="../public/docfx.min.css">
       <link rel="stylesheet" href="../public/main.css">
@@ -16,7 +16,7 @@
       <meta name="docfx:rel" content="../">
       
       
-      <meta name="docfx:docurl" content="https://github.com/ehtick/ACadSharp/new/master/apiSpec/new?filename=ACadSharp_Prototype1b_Segments_IPrototype1bSegment.md&amp;value=---%0Auid%3A%20ACadSharp.Prototype1b.Segments.IPrototype1bSegment%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
+      <meta name="docfx:docurl" content="https://github.com/ehtick/ACadSharp/new/master/apiSpec/new?filename=ACadSharp_Header_PlotStyleMode.md&amp;value=---%0Auid%3A%20ACadSharp.Header.PlotStyleMode%0Asummary%3A%20&#39;*You%20can%20override%20summary%20for%20the%20API%20here%20using%20*MARKDOWN*%20syntax&#39;%0A---%0A%0A*Please%20type%20below%20more%20information%20about%20this%20API%3A*%0A%0A">
       <meta name="loc:inThisArticle" content="In this article">
       <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
       <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
@@ -84,24 +84,26 @@
           <nav id="breadcrumb"></nav>
         </div>
 
-        <article data-uid="ACadSharp.Prototype1b.Segments.IPrototype1bSegment">
+        <article data-uid="ACadSharp.Header.PlotStyleMode">
 
 
 
-  <h1 id="ACadSharp_Prototype1b_Segments_IPrototype1bSegment" data-uid="ACadSharp.Prototype1b.Segments.IPrototype1bSegment" class="text-break">
-Interface IPrototype1bSegment  <a class="header-action link-secondary" title="View source" href="https://github.com/ehtick/ACadSharp/blob/master/src/ACadSharp/Prototype1b/Segments/IPrototype1bSegment.cs/#L3"><i class="bi bi-code-slash"></i></a>
+
+  <h1 id="ACadSharp_Header_PlotStyleMode" data-uid="ACadSharp.Header.PlotStyleMode" class="text-break">
+Enum PlotStyleMode  <a class="header-action link-secondary" title="View source" href="https://github.com/ehtick/ACadSharp/blob/master/src/ACadSharp/Header/PlotStyleMode.cs/#L8"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
-    <dl><dt>Namespace</dt><dd><a class="xref" href="ACadSharp.html">ACadSharp</a>.<a class="xref" href="ACadSharp.Prototype1b.html">Prototype1b</a>.<a class="xref" href="ACadSharp.Prototype1b.Segments.html">Segments</a></dd></dl>
+    <dl><dt>Namespace</dt><dd><a class="xref" href="ACadSharp.html">ACadSharp</a>.<a class="xref" href="ACadSharp.Header.html">Header</a></dd></dl>
   <dl><dt>Assembly</dt><dd>ACadSharp.dll</dd></dl>
   </div>
 
-  <div class="markdown summary"></div>
+  <div class="markdown summary"><p>Specifies how plot styles are assigned.</p>
+</div>
   <div class="markdown conceptual"></div>
 
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public interface IPrototype1bSegment</code></pre>
+    <pre><code class="lang-csharp hljs">public enum PlotStyleMode : short</code></pre>
   </div>
 
 
@@ -119,50 +121,29 @@ Interface IPrototype1bSegment  <a class="header-action link-secondary" title="Vi
   </div>
   </dd></dl>
 
-
-
-
-
-  <h2 class="section" id="properties">Properties
+  <h2 id="fields">Fields
 </h2>
-
-
-  <a id="ACadSharp_Prototype1b_Segments_IPrototype1bSegment_Header_" data-uid="ACadSharp.Prototype1b.Segments.IPrototype1bSegment.Header*"></a>
-
-  <h3 id="ACadSharp_Prototype1b_Segments_IPrototype1bSegment_Header" data-uid="ACadSharp.Prototype1b.Segments.IPrototype1bSegment.Header">
-  Header
-  <a class="header-action link-secondary" title="View source" href="https://github.com/ehtick/ACadSharp/blob/master/src/ACadSharp/Prototype1b/Segments/IPrototype1bSegment.cs/#L4"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"></div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">SegmentHeader Header { get; set; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
   <dl class="parameters">
-    <dt><a class="xref" href="ACadSharp.Prototype1b.SegmentHeader.html">SegmentHeader</a></dt>
-    <dd></dd>
+    <dt id="ACadSharp_Header_PlotStyleMode_ColorDependent"><code>ColorDependent = 1</code></dt>
+  
+  <dd><p>Plot styles are assigned based on color.</p>
+</dd>
+    <dt id="ACadSharp_Header_PlotStyleMode_Named"><code>Named = 0</code></dt>
+  
+  <dd><p>Uses named plot styles.</p>
+</dd>
   </dl>
 
 
-
-
-
-
-
-
+  <h2 id="ACadSharp_Header_PlotStyleMode_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Named plot styles are assigned by name; color-dependent plot styles are assigned based on object
+color.</p>
+</div>
 
 </article>
 
         <div class="contribution d-print-none">
-          <a href="https://github.com/ehtick/ACadSharp/blob/master/src/ACadSharp/Prototype1b/Segments/IPrototype1bSegment.cs/#L3" class="edit-link">Edit this page</a>
+          <a href="https://github.com/ehtick/ACadSharp/blob/master/src/ACadSharp/Header/PlotStyleMode.cs/#L8" class="edit-link">Edit this page</a>
         </div>
 
 
