@@ -4814,6 +4814,12 @@ references:
   commentId: T:ACadSharp.DxfFileToken
   fullName: ACadSharp.DxfFileToken
   nameWithType: DxfFileToken
+- uid: ACadSharp.DxfFileToken.AcIdBlockReference
+  name: AcIdBlockReference
+  href: api/ACadSharp.DxfFileToken.html#ACadSharp_DxfFileToken_AcIdBlockReference
+  commentId: F:ACadSharp.DxfFileToken.AcIdBlockReference
+  fullName: ACadSharp.DxfFileToken.AcIdBlockReference
+  nameWithType: DxfFileToken.AcIdBlockReference
 - uid: ACadSharp.DxfFileToken.AcdsDataSection
   name: AcdsDataSection
   href: api/ACadSharp.DxfFileToken.html#ACadSharp_DxfFileToken_AcdsDataSection
@@ -6675,6 +6681,12 @@ references:
   commentId: F:ACadSharp.DxfSubclassMarker.BlockRepresentationData
   fullName: ACadSharp.DxfSubclassMarker.BlockRepresentationData
   nameWithType: DxfSubclassMarker.BlockRepresentationData
+- uid: ACadSharp.DxfSubclassMarker.BlockRotateAction
+  name: BlockRotateAction
+  href: api/ACadSharp.DxfSubclassMarker.html#ACadSharp_DxfSubclassMarker_BlockRotateAction
+  commentId: F:ACadSharp.DxfSubclassMarker.BlockRotateAction
+  fullName: ACadSharp.DxfSubclassMarker.BlockRotateAction
+  nameWithType: DxfSubclassMarker.BlockRotateAction
 - uid: ACadSharp.DxfSubclassMarker.BlockRotationAction
   name: BlockRotationAction
   href: api/ACadSharp.DxfSubclassMarker.html#ACadSharp_DxfSubclassMarker_BlockRotationAction
@@ -25308,12 +25320,6 @@ references:
   isSpec: "True"
   fullName: ACadSharp.Entities.Spline.Knots
   nameWithType: Spline.Knots
-- uid: ACadSharp.Entities.Spline.MaxDegree
-  name: MaxDegree
-  href: api/ACadSharp.Entities.Spline.html#ACadSharp_Entities_Spline_MaxDegree
-  commentId: F:ACadSharp.Entities.Spline.MaxDegree
-  fullName: ACadSharp.Entities.Spline.MaxDegree
-  nameWithType: Spline.MaxDegree
 - uid: ACadSharp.Entities.Spline.Normal
   name: Normal
   href: api/ACadSharp.Entities.Spline.html#ACadSharp_Entities_Spline_Normal
@@ -35202,6 +35208,19 @@ references:
   commentId: T:ACadSharp.IO.CadReaderConfiguration
   fullName: ACadSharp.IO.CadReaderConfiguration
   nameWithType: CadReaderConfiguration
+- uid: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  name: CreateDefaults
+  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_CreateDefaults
+  commentId: P:ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  fullName: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  nameWithType: CadReaderConfiguration.CreateDefaults
+- uid: ACadSharp.IO.CadReaderConfiguration.CreateDefaults*
+  name: CreateDefaults
+  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_CreateDefaults_
+  commentId: Overload:ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  isSpec: "True"
+  fullName: ACadSharp.IO.CadReaderConfiguration.CreateDefaults
+  nameWithType: CadReaderConfiguration.CreateDefaults
 - uid: ACadSharp.IO.CadReaderConfiguration.Failsafe
   name: Failsafe
   href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_Failsafe
@@ -35215,19 +35234,6 @@ references:
   isSpec: "True"
   fullName: ACadSharp.IO.CadReaderConfiguration.Failsafe
   nameWithType: CadReaderConfiguration.Failsafe
-- uid: ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics
-  name: IgnoreProxyGraphics
-  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_IgnoreProxyGraphics
-  commentId: P:ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics
-  fullName: ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics
-  nameWithType: CadReaderConfiguration.IgnoreProxyGraphics
-- uid: ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics*
-  name: IgnoreProxyGraphics
-  href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_IgnoreProxyGraphics_
-  commentId: Overload:ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics
-  isSpec: "True"
-  fullName: ACadSharp.IO.CadReaderConfiguration.IgnoreProxyGraphics
-  nameWithType: CadReaderConfiguration.IgnoreProxyGraphics
 - uid: ACadSharp.IO.CadReaderConfiguration.KeepUnknownEntities
   name: KeepUnknownEntities
   href: api/ACadSharp.IO.CadReaderConfiguration.html#ACadSharp_IO_CadReaderConfiguration_KeepUnknownEntities
@@ -35693,19 +35699,19 @@ references:
   commentId: T:ACadSharp.IO.DwgReaderConfiguration
   fullName: ACadSharp.IO.DwgReaderConfiguration
   nameWithType: DwgReaderConfiguration
-- uid: ACadSharp.IO.DwgReaderConfiguration.CrcCheck
-  name: CrcCheck
-  href: api/ACadSharp.IO.DwgReaderConfiguration.html#ACadSharp_IO_DwgReaderConfiguration_CrcCheck
-  commentId: P:ACadSharp.IO.DwgReaderConfiguration.CrcCheck
-  fullName: ACadSharp.IO.DwgReaderConfiguration.CrcCheck
-  nameWithType: DwgReaderConfiguration.CrcCheck
-- uid: ACadSharp.IO.DwgReaderConfiguration.CrcCheck*
-  name: CrcCheck
-  href: api/ACadSharp.IO.DwgReaderConfiguration.html#ACadSharp_IO_DwgReaderConfiguration_CrcCheck_
-  commentId: Overload:ACadSharp.IO.DwgReaderConfiguration.CrcCheck
+- uid: ACadSharp.IO.DwgReaderConfiguration.CreateDefaults
+  name: CreateDefaults
+  href: api/ACadSharp.IO.DwgReaderConfiguration.html#ACadSharp_IO_DwgReaderConfiguration_CreateDefaults
+  commentId: P:ACadSharp.IO.DwgReaderConfiguration.CreateDefaults
+  fullName: ACadSharp.IO.DwgReaderConfiguration.CreateDefaults
+  nameWithType: DwgReaderConfiguration.CreateDefaults
+- uid: ACadSharp.IO.DwgReaderConfiguration.CreateDefaults*
+  name: CreateDefaults
+  href: api/ACadSharp.IO.DwgReaderConfiguration.html#ACadSharp_IO_DwgReaderConfiguration_CreateDefaults_
+  commentId: Overload:ACadSharp.IO.DwgReaderConfiguration.CreateDefaults
   isSpec: "True"
-  fullName: ACadSharp.IO.DwgReaderConfiguration.CrcCheck
-  nameWithType: DwgReaderConfiguration.CrcCheck
+  fullName: ACadSharp.IO.DwgReaderConfiguration.CreateDefaults
+  nameWithType: DwgReaderConfiguration.CreateDefaults
 - uid: ACadSharp.IO.DwgReaderConfiguration.ReadSummaryInfo
   name: ReadSummaryInfo
   href: api/ACadSharp.IO.DwgReaderConfiguration.html#ACadSharp_IO_DwgReaderConfiguration_ReadSummaryInfo
@@ -35992,19 +35998,6 @@ references:
   isSpec: "True"
   fullName: ACadSharp.IO.DxfReaderConfiguration.ClearCache
   nameWithType: DxfReaderConfiguration.ClearCache
-- uid: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  name: CreateDefaults
-  href: api/ACadSharp.IO.DxfReaderConfiguration.html#ACadSharp_IO_DxfReaderConfiguration_CreateDefaults
-  commentId: P:ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  fullName: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  nameWithType: DxfReaderConfiguration.CreateDefaults
-- uid: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults*
-  name: CreateDefaults
-  href: api/ACadSharp.IO.DxfReaderConfiguration.html#ACadSharp_IO_DxfReaderConfiguration_CreateDefaults_
-  commentId: Overload:ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  isSpec: "True"
-  fullName: ACadSharp.IO.DxfReaderConfiguration.CreateDefaults
-  nameWithType: DxfReaderConfiguration.CreateDefaults
 - uid: ACadSharp.IO.DxfWriter
   name: DxfWriter
   href: api/ACadSharp.IO.DxfWriter.html
@@ -62801,6 +62794,19 @@ references:
   isSpec: "True"
   fullName: ACadSharp.XData.ExtendedData.AddControlStrings
   nameWithType: ExtendedData.AddControlStrings
+- uid: ACadSharp.XData.ExtendedData.Clone
+  name: Clone()
+  href: api/ACadSharp.XData.ExtendedData.html#ACadSharp_XData_ExtendedData_Clone
+  commentId: M:ACadSharp.XData.ExtendedData.Clone
+  fullName: ACadSharp.XData.ExtendedData.Clone()
+  nameWithType: ExtendedData.Clone()
+- uid: ACadSharp.XData.ExtendedData.Clone*
+  name: Clone
+  href: api/ACadSharp.XData.ExtendedData.html#ACadSharp_XData_ExtendedData_Clone_
+  commentId: Overload:ACadSharp.XData.ExtendedData.Clone
+  isSpec: "True"
+  fullName: ACadSharp.XData.ExtendedData.Clone
+  nameWithType: ExtendedData.Clone
 - uid: ACadSharp.XData.ExtendedData.Records
   name: Records
   href: api/ACadSharp.XData.ExtendedData.html#ACadSharp_XData_ExtendedData_Records
@@ -62839,6 +62845,19 @@ references:
   fullName.vb: ACadSharp.XData.ExtendedDataBinaryChunk.New
   nameWithType: ExtendedDataBinaryChunk.ExtendedDataBinaryChunk
   nameWithType.vb: ExtendedDataBinaryChunk.New
+- uid: ACadSharp.XData.ExtendedDataBinaryChunk.Clone
+  name: Clone()
+  href: api/ACadSharp.XData.ExtendedDataBinaryChunk.html#ACadSharp_XData_ExtendedDataBinaryChunk_Clone
+  commentId: M:ACadSharp.XData.ExtendedDataBinaryChunk.Clone
+  fullName: ACadSharp.XData.ExtendedDataBinaryChunk.Clone()
+  nameWithType: ExtendedDataBinaryChunk.Clone()
+- uid: ACadSharp.XData.ExtendedDataBinaryChunk.Clone*
+  name: Clone
+  href: api/ACadSharp.XData.ExtendedDataBinaryChunk.html#ACadSharp_XData_ExtendedDataBinaryChunk_Clone_
+  commentId: Overload:ACadSharp.XData.ExtendedDataBinaryChunk.Clone
+  isSpec: "True"
+  fullName: ACadSharp.XData.ExtendedDataBinaryChunk.Clone
+  nameWithType: ExtendedDataBinaryChunk.Clone
 - uid: ACadSharp.XData.ExtendedDataControlString
   name: ExtendedDataControlString
   href: api/ACadSharp.XData.ExtendedDataControlString.html
@@ -63394,6 +63413,19 @@ references:
   fullName.vb: ACadSharp.XData.ExtendedDataRecord.New
   nameWithType: ExtendedDataRecord.ExtendedDataRecord
   nameWithType.vb: ExtendedDataRecord.New
+- uid: ACadSharp.XData.ExtendedDataRecord.Clone
+  name: Clone()
+  href: api/ACadSharp.XData.ExtendedDataRecord.html#ACadSharp_XData_ExtendedDataRecord_Clone
+  commentId: M:ACadSharp.XData.ExtendedDataRecord.Clone
+  fullName: ACadSharp.XData.ExtendedDataRecord.Clone()
+  nameWithType: ExtendedDataRecord.Clone()
+- uid: ACadSharp.XData.ExtendedDataRecord.Clone*
+  name: Clone
+  href: api/ACadSharp.XData.ExtendedDataRecord.html#ACadSharp_XData_ExtendedDataRecord_Clone_
+  commentId: Overload:ACadSharp.XData.ExtendedDataRecord.Clone
+  isSpec: "True"
+  fullName: ACadSharp.XData.ExtendedDataRecord.Clone
+  nameWithType: ExtendedDataRecord.Clone
 - uid: ACadSharp.XData.ExtendedDataRecord.Code
   name: Code
   href: api/ACadSharp.XData.ExtendedDataRecord.html#ACadSharp_XData_ExtendedDataRecord_Code
